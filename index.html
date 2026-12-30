@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lords Institute of Engineering & Technology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <div class="container top-content">
+        <span>23 Years of Educational Excellence</span>
+        <span>📞 +91-6309012442 | ✉ principal@lords.ac.in</span>
+    </div>
+</div>
+
+<!-- HEADER -->
+<header>
+    <div class="container header-content">
+        <div class="logo">
+            <div class="logo-icon">L</div>
+            <div>
+                <h2>LORDS</h2>
+                <p>INSTITUTE OF ENGINEERING & TECHNOLOGY</p>
+            </div>
+        </div>
+
+        <button class="menu-toggle" onclick="toggleMenu()"
+                aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li class="dropdown">
+                    <a href="#about">About Us ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="#about">About College</a>
+                        <a href="#about">Vision & Mission</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#courses">Departments ▾</a>
+                    <div class="dropdown-menu">
+                        <a href="#courses">CSE</a>
+                        <a href="#courses">ECE</a>
+                        <a href="#courses">Mechanical</a>
+                        <a href="#courses">Civil</a>
+                    </div>
+                </li>
+                <li><a href="#placements">Placements</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#admission">Admissions</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- ANNOUNCEMENT -->
+<div class="announcement">
+    <strong>📢 LATEST UPDATES:</strong>
+    <div class="announcement-text">
+        Admissions Open | Welcome to Lords Institute of Engineering & Technology |
+        Explore Academic Excellence
+    </div>
+</div>
+
+<!-- HERO SLIDER -->
+<section class="hero">
+    <div class="slider">
+
+        <div class="slide active"
+             style="background-image:linear-gradient(#001a35a6,#001a35a6),url('https://images.unsplash.com/photo-1562774053-701939374585?w=1600');">
+            <div class="hero-content">
+                <h4>WELCOME TO LORDS INSTITUTE</h4>
+                <h1>Engineering The Future,<br>Empowering Innovators</h1>
+                <p>Building knowledge, innovation and leadership for a better tomorrow.</p>
+                <a href="#about" class="btn primary">Explore More</a>
+                <a href="#admission" class="btn secondary">Apply Now</a>
+            </div>
+        </div>
+
+        <div class="slide"
+             style="background-image:linear-gradient(#001a35a6,#001a35a6),url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600');">
+            <div class="hero-content">
+                <h4>QUALITY EDUCATION</h4>
+                <h1>Learn Today,<br>Lead Tomorrow</h1>
+                <p>Discover opportunities and build your successful career.</p>
+                <a href="#courses" class="btn primary">Our Departments</a>
+            </div>
+        </div>
+
+        <div class="slide"
+             style="background-image:linear-gradient(#001a35a6,#001a35a6),url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600');">
+            <div class="hero-content">
+                <h4>INNOVATION & TECHNOLOGY</h4>
+                <h1>Dream Big,<br>Achieve Excellence</h1>
+                <p>Creating tomorrow's technology leaders.</p>
+                <a href="#admission" class="btn primary">Join Us</a>
+            </div>
+        </div>
+
+        <button class="slider-btn prev" onclick="changeSlide(-1)" aria-label="Previous slide">❮</button>
+        <button class="slider-btn next" onclick="changeSlide(1)" aria-label="Next slide">❯</button>
+
+        <div class="dots">
+            <button class="active-dot" onclick="showSlide(0)" aria-label="Slide 1"></button>
+            <button onclick="showSlide(1)" aria-label="Slide 2"></button>
+            <button onclick="showSlide(2)" aria-label="Slide 3"></button>
+        </div>
+    </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section class="highlights">
+    <div class="container highlight-grid">
+        <div class="highlight-card">
+            <h2>23+</h2>
+            <p>Years of Excellence</p>
+        </div>
+        <div class="highlight-card">
+            <h2>4500+</h2>
+            <p>Students</p>
+        </div>
+        <div class="highlight-card">
+            <h2>12000+</h2>
+            <p>Graduates</p>
+        </div>
+        <div class="highlight-card">
+            <h2>20+</h2>
+            <p>States Represented</p>
+        </div>
+    </div>
+</section>
+
+<!-- NEWS -->
+<section class="news section-padding" id="news">
+    <div class="container">
+        <div class="section-heading">
+            <span>WHAT'S HAPPENING</span>
+            <h2>Latest News & Announcements</h2>
+        </div>
+
+        <div class="news-grid">
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=700" alt="College students">
+                <div class="news-info">
+                    <span>COLLEGE NEWS</span>
+                    <h3>Welcome to Lords Institute</h3>
+                    <p>Explore academic excellence and opportunities at Lords.</p>
+                    <a href="#about">Read More →</a>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700" alt="Technology">
+                <div class="news-info">
+                    <span>EVENTS</span>
+                    <h3>Technology & Innovation</h3>
+                    <p>Encouraging students through innovation and learning.</p>
+                    <a href="#courses">Read More →</a>
+                </div>
+            </div>
+
+            <div class="news-card">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=700" alt="Students">
+                <div class="news-info">
+                    <span>ACHIEVEMENTS</span>
+                    <h3>Student Achievements</h3>
+                    <p>Celebrating student success and achievements.</p>
+                    <a href="#placements">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section-padding" id="about">
+    <div class="container about-content">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=900" alt="College building">
+        </div>
+        <div class="about-text">
+            <span>ABOUT OUR INSTITUTE</span>
+            <h2>Welcome to Lords Institute of Engineering & Technology</h2>
+            <p>Lords Institute of Engineering & Technology is committed to providing quality education, practical knowledge and professional skills.</p>
+            <p>We encourage innovation, research, creativity and entrepreneurship to prepare students for the future.</p>
+            <a href="#courses" class="btn primary">Discover More</a>
+        </div>
+    </div>
+</section>
+
+<!-- DEPARTMENTS -->
+<section class="departments section-padding" id="courses">
+    <div class="container">
+        <div class="section-heading">
+            <span>ACADEMIC EXCELLENCE</span>
+            <h2>Our Departments</h2>
+        </div>
+
+        <div class="department-grid">
+            <div class="department-card">
+                <div class="department-icon">💻</div>
+                <h3>Computer Science & Engineering</h3>
+                <p>Learn modern computing and software technologies.</p>
+            </div>
+            <div class="department-card">
+                <div class="department-icon">⚙️</div>
+                <h3>Mechanical Engineering</h3>
+                <p>Explore design, manufacturing and innovation.</p>
+            </div>
+            <div class="department-card">
+                <div class="department-icon">📡</div>
+                <h3>Electronics & Communication</h3>
+                <p>Discover electronics and communication systems.</p>
+            </div>
+            <div class="department-card">
+                <div class="department-icon">🏗️</div>
+                <h3>Civil Engineering</h3>
+                <p>Build the infrastructure of tomorrow.</p>
+            </div>
+            <div class="department-card">
+                <div class="department-icon">🌐</div>
+                <h3>Information Technology</h3>
+                <p>Develop skills in modern IT technologies.</p>
+            </div>
+            <div class="department-card">
+                <div class="department-icon">📊</div>
+                <h3>Management Studies</h3>
+                <p>Develop leadership and business skills.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PLACEMENTS -->
+<section class="placements section-padding" id="placements">
+    <div class="container">
+        <div class="section-heading">
+            <span>CAREER OPPORTUNITIES</span>
+            <h2>Our Placement Highlights</h2>
+        </div>
+        <div class="placement-grid">
+            <div><h2>21+</h2><p>Placement Drives</p></div>
+            <div><h2>174+</h2><p>Placement Offers</p></div>
+            <div><h2>4 LPA</h2><p>Highest Package</p></div>
+            <div><h2>3 LPA</h2><p>Second Highest Package</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ADMISSION FORM -->
+<section class="admission section-padding" id="admission">
+    <div class="container">
+        <div class="section-heading">
+            <span>START YOUR JOURNEY</span>
+            <h2>Admission Enquiry Form</h2>
+            <p>Fill in your details and our admission team can contact you.</p>
+        </div>
+
+        <form class="admission-form" id="admissionForm">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="studentName">Full Name *</label>
+                    <input type="text" id="studentName" name="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentPhone">Mobile Number *</label>
+                    <input type="tel" id="studentPhone" name="phone"
+                           placeholder="10-digit mobile number"
+                           pattern="[0-9]{10}" maxlength="10" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentEmail">Email Address *</label>
+                    <input type="email" id="studentEmail" name="email"
+                           placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentCourse">Select Course *</label>
+                    <select id="studentCourse" name="course" required>
+                        <option value="">Choose Course</option>
+                        <option value="CSE">Computer Science & Engineering</option>
+                        <option value="ECE">Electronics & Communication</option>
+                        <option value="Mechanical">Mechanical Engineering</option>
+                        <option value="Civil">Civil Engineering</option>
+                        <option value="IT">Information Technology</option>
+                        <option value="Management">Management Studies</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="studentMessage">Your Message</label>
+                <textarea id="studentMessage" name="message" rows="5"
+                          placeholder="Write your enquiry here"></textarea>
+            </div>
+
+            <button type="submit" class="btn primary">Submit Enquiry</button>
+            <p id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact section-padding" id="contact">
+    <div class="container contact-content">
+        <div>
+            <span>JOIN LORDS TODAY</span>
+            <h2>Build Your Future With Us</h2>
+            <p>Start your journey towards academic and professional excellence.</p>
+        </div>
+        <a href="https://www.lords.ac.in/contact-us/" class="btn primary" target="_blank" rel="noopener">Contact Us</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container footer-grid">
+        <div>
+            <h2>LORDS</h2>
+            <p>Institute of Engineering & Technology</p>
+            <p>Engineering the Future, Empowering Innovators.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#about">About Us</a>
+            <a href="#courses">Departments</a>
+            <a href="#placements">Placements</a>
+            <a href="#admission">Admissions</a>
+            <a href="#contact">Contact Us</a>
+        </div>
+
+        <div>
+            <h3>Contact Information</h3>
+            <p>📍 Himayath Sagar, Hyderabad, Telangana</p>
+            <p>📞 +91-6309012442</p>
+            <p>✉ principal@lords.ac.in</p>
+        </div>
+    </div>
+
+    <div class="copyright">
+        <p>© 2026 Lords Institute of Engineering & Technology. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
